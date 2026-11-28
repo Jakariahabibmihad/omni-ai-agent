@@ -1,0 +1,14 @@
+{
+  "last_model": "/home/habib/Omni_AI_Agent/engine/models/qwen2.5-coder-7b.gguf",
+  "temperature": 0.69,
+  "web_search": false,
+  "ngl": 0,
+  "ctx": 2048,
+  "max_tokens": 1024,
+  "system_prompt": "",
+  "auto_load": false,
+  "max_steps": 12,
+  "automation_mode": "safe",
+  "automation_scope": "workspace",
+  "workspace": "/home/habib/Omni_AI_Agent/workspace"
+}
